@@ -1,0 +1,21 @@
+# === 编译产物 ===
+Debug/
+
+# === CCS / Eclipse 用户级配置 ===
+.settings/
+.theia/
+.launches/
+
+# === Claude Code 本地状态 ===
+.agents/
+.claude/
+
+# === 项目文档与演示稿（非源代码） ===
+outputs/
+
+# === 操作系统杂项 ===
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+*~
